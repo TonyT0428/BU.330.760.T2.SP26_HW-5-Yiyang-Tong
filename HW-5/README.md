@@ -30,7 +30,7 @@ meeting-notes-parser/
 - Only parses — does not create calendar events or send emails.
 
 ## Walkthrough Video
-[Watch the Demo Video](Paste your video link here)
+[Watch the Demo Video](https://youtu.be/_FmsMEeaYno)
 
 ## Reflection
 I learned the importance of separating deterministic code (date logic) from LLM reasoning. This makes the skill much more reliable and truly reusable.
